@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Fresco Fragrances | Fine Parfumerie</title>
+  <meta name="description" content="About Fresco Fragrances — our house story, craftsmanship, and philosophy: presence that naturally earns attention." />
+
+  <!-- Google Fonts: High-Contrast Luxury Serif & Architectural Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Apply saved Day/Night theme before first paint -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('fresco-theme');
+        if (t === 'day' || t === 'night') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Subtle Ambient Grain Overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Custom Floating Cursor Badge for Product Hover -->
+  <div id="product-cursor" class="product-cursor" aria-hidden="true">
+    <span>Open Sensation V1</span>
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <!-- Day / Night Switch -->
+  <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to day theme">
+    <span class="toggle-track" aria-hidden="true">
+      <svg class="toggle-icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+      </svg>
+      <svg class="toggle-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+      </svg>
+      <span class="toggle-knob"></span>
+    </span>
+    <span class="toggle-label" id="toggle-label">Night</span>
+  </button>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand-link" aria-label="Fresco Fragrances Home">
+        <img src="./assets/fresco-logo-ivory.png" alt="Fresco Fragrances" class="brand-logo logo-ivory" />
+        <img src="./assets/fresco-logo-crimson.png" alt="Fresco Fragrances" class="brand-logo logo-crimson" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html" class="nav-link">Maison</a>
+        <a href="./index.html#collection" class="nav-link">Collection</a>
+        <a href="./index.html#gallery" class="nav-link">Gallery</a>
+        <a href="./about.html" class="nav-link active" aria-current="page">About Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./index.html#collection" class="header-cta">
+          <span>Collection</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ABOUT US HERO -->
+    <section class="about-hero">
+      <div class="container about-hero-inner">
+        <p class="eyebrow centered">
+          <span class="eyebrow-line"></span>
+          About Us
+          <span class="eyebrow-line"></span>
+        </p>
+        <h1 class="about-hero-title">The House of <em>Fresco</em></h1>
+        <span class="hero-rule about-rule" aria-hidden="true"></span>
+        <p class="about-hero-lead">
+          An Australian luxury fragrance house dedicated to modern, refined compositions crafted to become an unmistakable part of who you are.
+        </p>
+      </div>
+    </section>
+
+    <!-- BUSINESS STORY & CRAFTSMANSHIP -->
+    <section class="about-story-section">
+      <div class="container">
+        <div class="about-story-grid">
+          <div class="about-story-copy reveal-up">
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span>
+              Our Maison
+            </p>
+            <h2 class="section-title about-section-title">Modern Luxury, Distilled with Restraint</h2>
+            <p class="about-paragraph">
+              Founded in Australia, <strong>Fresco Fragrances</strong> was created with a singular vision: to craft contemporary Eau de Parfum creations that balance effortless freshness with lasting character. Every release is developed in small, considered editions — never rushed, never trend-chasing.
+            </p>
+            <p class="about-paragraph">
+              From the weight of our coloured heavy-wall glass flacons and architectural ribbed monolith caps to our textured cotton-paper labels and linen presentation boxes, every tactile detail reflects quiet confidence. Beginning with our debut release, <strong>Sensation V1</strong>, and expanding into upcoming chapters including <strong>Seduction V1</strong>, Fresco stands for fragrances that people recognise and remember.
+            </p>
+
+            <div class="about-pillars">
+              <div class="about-pillar">
+                <span class="pillar-num">01</span>
+                <h3>Eau de Parfum</h3>
+                <p>High-concentration formulations crafted for refined day-to-evening longevity.</p>
+              </div>
+              <div class="about-pillar">
+                <span class="pillar-num">02</span>
+                <h3>Architectural Design</h3>
+                <p>Heavy-walled coloured glass, ribbed matte-black caps, and cotton-paper labels.</p>
+              </div>
+              <div class="about-pillar">
+                <span class="pillar-num">03</span>
+                <h3>Curated Editions</h3>
+                <p>Focused releases built around individuality rather than mass-market volume.</p>
+              </div>
+            </div>
+          </div>
+
+          <figure class="about-story-media reveal-up">
+            <img
+              src="./assets/gallery-suspended.jpg"
+              alt="Fresco Fragrances linen box and ruby Sensation V1 Eau de Parfum bottle"
+              loading="eager"
+            />
+            <figcaption>Fresco Fragrances — Signature 50 ml Presentation</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE PHILOSOPHY SECTION -->
+    <section id="philosophy" class="philosophy-section" data-light-section="true">
+      <div class="paper-texture" aria-hidden="true"></div>
+      <div class="container philosophy-container">
+        <div class="philosophy-brand-mark reveal-up">
+          <img src="./assets/fresco-logo-ivory.png" alt="Fresco Fragrances" class="philosophy-logo logo-night" />
+          <img src="./assets/fresco-logo-crimson.png" alt="Fresco Fragrances" class="philosophy-logo logo-day" />
+        </div>
+
+        <div class="philosophy-header reveal-up">
+          <p class="eyebrow crimson centered">
+            <span class="eyebrow-line crimson-line"></span>
+            The Philosophy
+            <span class="eyebrow-line crimson-line"></span>
+          </p>
+          <h2 class="philosophy-title">Presence That Naturally Earns Attention</h2>
+        </div>
+
+        <blockquote class="philosophy-quote reveal-up">
+          <p>
+            “At Fresco, we believe a great fragrance shouldn’t need to demand attention. It should naturally earn it.”
+          </p>
+        </blockquote>
+
+        <div class="philosophy-divider reveal-up" aria-hidden="true">
+          <span></span>
+          <i>✦</i>
+          <span></span>
+        </div>
+
+        <div class="philosophy-editorial reveal-up">
+          <p class="editorial-lead">
+            Introducing <strong>Sensation V1</strong> by Fresco Fragrances. A modern masculine fragrance created for the man who values confidence, presence and effortless sophistication.
+          </p>
+
+          <div class="editorial-columns">
+            <p>
+              Fresh, clean and distinctive, Sensation V1 captures the feeling of a fresh start while bringing an unmistakable sense of character. Designed to complement the modern man, its refreshing scent creates an impression that feels both refined and effortlessly confident.
+            </p>
+            <p>
+              More than just a fragrance, Sensation V1 is an expression of individuality. Whether worn throughout the day or into the evening, it is designed to become part of your identity — something people recognise and remember.
+            </p>
+          </div>
+        </div>
+
+        <div class="philosophy-signature reveal-up">
+          <span class="sig-script">Fresco Fragrances</span>
+          <span class="sig-meta">MAISON DE PARFUM · AUSTRALIA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING BANNER -->
+    <section class="atelier-banner">
+      <div class="container atelier-inner reveal-up">
+        <div class="atelier-text">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Explore Our Creations
+          </p>
+          <h2 class="atelier-heading">Discover the Collection.</h2>
+          <p class="atelier-sub">Sensation V1 Available Now · Seduction V1 Coming Soon</p>
+        </div>
+        <div class="atelier-cta-wrap">
+          <a href="./index.html#collection" class="btn-ghost">View Collection</a>
+          <a href="https://frescofragrance.netlify.app/" class="btn-primary product-trigger">
+            <span>Visit Fresco Boutique</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/fresco-logo-ivory.png" alt="Fresco Fragrances" class="footer-logo logo-night" />
+        <img src="./assets/fresco-logo-crimson.png" alt="Fresco Fragrances" class="footer-logo logo-day" />
+        <p class="footer-tagline">Presence that naturally earns attention.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="./index.html">Maison</a>
+        <a href="./index.html#collection">Collection</a>
+        <a href="./index.html#gallery">Gallery</a>
+        <a href="./about.html">About Us</a>
+        <a href="https://frescofragrance.netlify.app/" rel="noopener">Official Store ↗</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Fresco Fragrances. All rights reserved.</span>
+        <span>Maison de Parfum · Australia</span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="./app.js"></script>
+</body>
+</html>

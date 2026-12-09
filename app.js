@@ -88,9 +88,11 @@ const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightbox-img');
 const lightboxCaption = document.getElementById('lightbox-caption');
 const lightboxClose = document.getElementById('lightbox-close');
+const galleryTrack = document.getElementById('gallery-track');
 
 function openLightbox(src, caption) {
   if (!lightbox || !lightboxImg) return;
+  if (galleryTrack) galleryTrack.classList.add('is-paused');
   lightboxImg.src = src;
   lightboxImg.alt = caption || '';
   if (lightboxCaption) lightboxCaption.textContent = caption || '';
@@ -101,6 +103,7 @@ function openLightbox(src, caption) {
 
 function closeLightbox() {
   if (!lightbox || lightbox.hidden) return;
+  if (galleryTrack) galleryTrack.classList.remove('is-paused');
   lightbox.classList.remove('open');
   document.body.style.overflow = '';
   setTimeout(() => {
