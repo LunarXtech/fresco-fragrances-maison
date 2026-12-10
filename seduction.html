@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seduction V1 — Coming Soon | Fresco Fragrances</title>
+  <meta name="description" content="Seduction V1 by Fresco Fragrances — Edition No. 02 Eau de Parfum (50 ml). Coming Soon." />
+
+  <!-- Google Fonts: High-Contrast Luxury Serif & Architectural Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Apply saved Day/Night theme before first paint -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('fresco-theme');
+        if (t === 'day' || t === 'night') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Subtle Ambient Grain Overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Custom Floating Cursor Badge for Product Hover -->
+  <div id="product-cursor" class="product-cursor" aria-hidden="true">
+    <span id="product-cursor-text">Open Sensation V1</span>
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <!-- Day / Night Switch -->
+  <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to day theme">
+    <span class="toggle-track" aria-hidden="true">
+      <svg class="toggle-icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+      </svg>
+      <svg class="toggle-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+      </svg>
+      <span class="toggle-knob"></span>
+    </span>
+    <span class="toggle-label" id="toggle-label">Night</span>
+  </button>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand-link" aria-label="Fresco Fragrances Home">
+        <img src="./assets/fresco-logo-ivory.png" alt="Fresco Fragrances" class="brand-logo logo-ivory" />
+        <img src="./assets/fresco-logo-crimson.png" alt="Fresco Fragrances" class="brand-logo logo-crimson" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html" class="nav-link">Maison</a>
+        <a href="./index.html#collection" class="nav-link active">Collection</a>
+        <a href="./index.html#gallery" class="nav-link">Gallery</a>
+        <a href="./about.html" class="nav-link">About Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./index.html#collection" class="header-cta">
+          <span>Collection</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SEDUCTION V1 COMING SOON SHOWCASE -->
+    <section class="seduction-hero">
+      <div class="container">
+        <a href="./index.html" class="back-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M19 12H5M11 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Back to Fresco Fragrances</span>
+        </a>
+
+        <div class="product-showcase-grid seduction-grid">
+          <!-- Rose Glass Bottle Pedestal -->
+          <div class="product-card product-card-upcoming seduction-stage-card">
+            <div class="product-card-halo upcoming-halo" aria-hidden="true"></div>
+            <div class="product-card-badge upcoming-badge">
+              <span>Coming Soon</span>
+            </div>
+
+            <figure class="product-figure">
+              <img
+                src="./assets/seduction-v1-cutout.png"
+                alt="Fresco Fragrances Seduction V1 Eau de Parfum 50 ml rose glass bottle"
+                class="product-image"
+                loading="eager"
+              />
+              <div class="product-pedestal-shadow" aria-hidden="true"></div>
+            </figure>
+
+            <div class="product-card-footer">
+              <div>
+                <span class="card-edition">Edition No. 02</span>
+                <h2 class="card-name">Seduction V1</h2>
+              </div>
+              <span class="card-action upcoming-action">In Final Composition</span>
+            </div>
+          </div>
+
+          <!-- Seduction V1 Editorial Dossier -->
+          <div class="product-dossier seduction-dossier">
+            <span class="dossier-label">Fresco Fragrances · Edition No. 02</span>
+
+            <div class="dossier-title-row">
+              <h1 class="dossier-title seduction-title">SEDUCTION V1</h1>
+              <span class="status-pill status-pill-rose">Coming Soon</span>
+            </div>
+
+            <p class="dossier-subtitle">Allure that lingers long after the moment has passed.</p>
+
+            <p class="dossier-body">
+              The second chapter from the House of Fresco. Currently in final composition, <strong>Seduction V1</strong> is crafted for quiet magnetism — balancing warm depth, effortless refinement, and unmistakable presence. Housed in heavy-walled rose glass crowned with Fresco’s signature ribbed matte-black monolith cap.
+            </p>
+
+            <div class="coming-soon-notice">
+              <span class="notice-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Coming Soon</strong>
+                <p>Seduction V1 is currently in preparation and will be released exclusively through the Fresco Fragrances Boutique.</p>
+              </div>
+            </div>
+
+            <div class="dossier-specs" role="list" aria-label="Seduction V1 Specifications">
+              <div class="dossier-row" role="listitem">
+                <span class="dossier-key">Edition</span>
+                <span class="dossier-dots"></span>
+                <span class="dossier-val">No. 02</span>
+              </div>
+              <div class="dossier-row" role="listitem">
+                <span class="dossier-key">Concentration</span>
+                <span class="dossier-dots"></span>
+                <span class="dossier-val">Eau de Parfum</span>
+              </div>
+              <div class="dossier-row" role="listitem">
+                <span class="dossier-key">Volume</span>
+                <span class="dossier-dots"></span>
+                <span class="dossier-val">50 ml</span>
+              </div>
+              <div class="dossier-row highlight-row" role="listitem">
+                <span class="dossier-key">Availability</span>
+                <span class="dossier-dots"></span>
+                <span class="dossier-val price-val">Coming Soon</span>
+              </div>
+            </div>
+
+            <div class="dossier-pillars">
+              <div class="pillar">
+                <span class="pillar-num">I</span>
+                <span class="pillar-text">Magnetic Allure</span>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">II</span>
+                <span class="pillar-text">Warm Refined Depth</span>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">III</span>
+                <span class="pillar-text">Evening Presence</span>
+              </div>
+            </div>
+
+            <div class="seduction-actions">
+              <div class="btn-upcoming btn-wide" aria-disabled="true">
+                <span>Coming Soon — Edition No. 02</span>
+              </div>
+              <a href="https://frescofragrance.netlify.app/" class="btn-ghost btn-wide product-trigger" data-cursor-label="Open Sensation V1">
+                <span>While You Wait — Explore Sensation V1 ($200 AUD) ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/fresco-logo-ivory.png" alt="Fresco Fragrances" class="footer-logo logo-night" />
+        <img src="./assets/fresco-logo-crimson.png" alt="Fresco Fragrances" class="footer-logo logo-day" />
+        <p class="footer-tagline">Presence that naturally earns attention.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="./index.html">Maison</a>
+        <a href="./index.html#collection">Collection</a>
+        <a href="./index.html#gallery">Gallery</a>
+        <a href="./about.html">About Us</a>
+        <a href="https://frescofragrance.netlify.app/" rel="noopener">Official Store ↗</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Fresco Fragrances. All rights reserved.</span>
+        <span>Maison de Parfum · Australia</span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="./app.js"></script>
+</body>
+</html>

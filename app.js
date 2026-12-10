@@ -4,8 +4,9 @@
 const header = document.getElementById('site-header');
 const philosophySection = document.getElementById('philosophy');
 const cursorEl = document.getElementById('product-cursor');
+const cursorTextEl = document.getElementById('product-cursor-text');
 
-/* Floating "Open Sensation V1" cursor on product links */
+/* Floating product cursor on product links */
 let cursorX = 0;
 let cursorY = 0;
 let targetX = 0;
@@ -17,7 +18,12 @@ window.addEventListener('pointermove', (e) => {
 });
 
 document.querySelectorAll('.product-trigger').forEach((el) => {
-  el.addEventListener('pointerenter', () => cursorEl && cursorEl.classList.add('active'));
+  el.addEventListener('pointerenter', () => {
+    if (cursorTextEl && el.dataset.cursorLabel) {
+      cursorTextEl.textContent = el.dataset.cursorLabel;
+    }
+    if (cursorEl) cursorEl.classList.add('active');
+  });
   el.addEventListener('pointerleave', () => cursorEl && cursorEl.classList.remove('active'));
 });
 

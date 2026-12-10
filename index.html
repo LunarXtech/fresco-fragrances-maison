@@ -29,7 +29,7 @@
 
   <!-- Custom Floating Cursor Badge for Product Hover -->
   <div id="product-cursor" class="product-cursor" aria-hidden="true">
-    <span>Open Sensation V1</span>
+    <span id="product-cursor-text">Open Sensation V1</span>
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
       <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
@@ -74,10 +74,17 @@
   </header>
 
   <main>
-    <!-- HERO — Simple, quiet, brand-focused luxury -->
-    <section id="hero" class="hero">
-      <div class="container hero-layout">
-        <div class="hero-text">
+    <!-- HERO — Ambient low-opacity video + Brand Identity + Both Signature Creations -->
+    <section id="hero" class="hero hero-showcase">
+      <div class="hero-video-wrap" aria-hidden="true">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto">
+          <source src="./assets/hero-bg.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-video-veil"></div>
+      </div>
+
+      <div class="container hero-showcase-inner">
+        <div class="hero-brand-head">
           <p class="hero-kicker">Maison de Parfum &nbsp;—&nbsp; Australia</p>
 
           <h1 class="hero-name">
@@ -85,43 +92,69 @@
             <span class="hero-version">Fragrances</span>
           </h1>
 
-          <span class="hero-rule" aria-hidden="true"></span>
+          <span class="hero-rule hero-rule-center" aria-hidden="true"></span>
 
           <p class="hero-line">
             A great fragrance shouldn’t need to demand attention.<br />
             It should naturally earn it.
           </p>
-
-          <p class="hero-meta">
-            <span>Fine Parfumerie</span>
-            <span class="hero-meta-dot" aria-hidden="true"></span>
-            <span>Modern Masculine</span>
-            <span class="hero-meta-dot" aria-hidden="true"></span>
-            <span>Crafted for Presence</span>
-          </p>
-
-          <div class="hero-actions">
-            <a href="#collection" class="btn-primary">
-              <span>Explore the Collection</span>
-            </a>
-            <a href="./about.html" class="hero-textlink">About Us</a>
-          </div>
         </div>
 
-        <a
-          href="#collection"
-          class="hero-visual"
-          aria-label="Explore the Fresco Fragrances Collection"
-        >
-          <span class="hero-arch" aria-hidden="true"></span>
-          <img
-            src="./assets/sensation-v1-cutout.png"
-            alt="Fresco Fragrances signature red glass bottle with black ribbed cap"
-            class="hero-bottle"
-          />
-          <span class="hero-floor" aria-hidden="true"></span>
-          <span class="hero-caption">Debut Edition &nbsp;·&nbsp; Sensation V1</span>
-        </a>
+        <div class="hero-creations-block">
+          <p class="eyebrow centered hero-creations-eyebrow">
+            <span class="eyebrow-line"></span>
+            Signature Creations
+            <span class="eyebrow-line"></span>
+          </p>
+
+          <div class="hero-creations-grid">
+            <!-- Product 1: Sensation V1 -->
+            <a
+              href="https://frescofragrance.netlify.app/"
+              class="hero-product-card product-trigger"
+              data-cursor-label="Open Sensation V1"
+              aria-label="Sensation V1 — Eau de Parfum, 50 ml, $200 AUD. Open product page."
+            >
+              <span class="hero-card-tag">Available Now</span>
+              <div class="hero-card-media">
+                <img
+                  src="./assets/sensation-v1-cutout.png"
+                  alt="Fresco Fragrances Sensation V1 Eau de Parfum ruby red glass bottle"
+                  class="hero-card-bottle"
+                />
+                <span class="hero-floor" aria-hidden="true"></span>
+              </div>
+              <div class="hero-card-info">
+                <span class="hero-card-edition">Edition No. 01</span>
+                <h2 class="hero-card-name">Sensation V1</h2>
+                <p class="hero-card-meta">Eau de Parfum &nbsp;·&nbsp; 50 ml &nbsp;·&nbsp; $200 AUD</p>
+              </div>
+            </a>
+
+            <!-- Product 2: Seduction V1 -->
+            <a
+              href="./seduction.html"
+              class="hero-product-card hero-product-card-rose product-trigger"
+              data-cursor-label="Preview Seduction V1"
+              aria-label="Seduction V1 — Coming Soon. View Seduction V1 details."
+            >
+              <span class="hero-card-tag hero-card-tag-soon">Coming Soon</span>
+              <div class="hero-card-media">
+                <img
+                  src="./assets/seduction-v1-cutout.png"
+                  alt="Fresco Fragrances Seduction V1 Eau de Parfum rose glass bottle"
+                  class="hero-card-bottle"
+                />
+                <span class="hero-floor" aria-hidden="true"></span>
+              </div>
+              <div class="hero-card-info">
+                <span class="hero-card-edition">Edition No. 02</span>
+                <h2 class="hero-card-name">Seduction V1</h2>
+                <p class="hero-card-meta">Eau de Parfum &nbsp;·&nbsp; 50 ml &nbsp;·&nbsp; Coming Soon</p>
+              </div>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -143,6 +176,7 @@
             <a
               href="https://frescofragrance.netlify.app/"
               class="product-card product-trigger"
+              data-cursor-label="Open Sensation V1"
               aria-label="Sensation V1 — Eau de Parfum, 50 ml, $200 AUD. Click to open official product page."
             >
               <div class="product-card-halo" aria-hidden="true"></div>
@@ -200,7 +234,7 @@
               </div>
 
               <div class="dossier-cta-slot">
-                <a href="https://frescofragrance.netlify.app/" class="btn-primary btn-wide product-trigger">
+                <a href="https://frescofragrance.netlify.app/" class="btn-primary btn-wide product-trigger" data-cursor-label="Open Sensation V1">
                   <span>Acquire Sensation V1 — $200 AUD</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
                     <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round"/>
@@ -210,9 +244,14 @@
             </div>
           </article>
 
-          <!-- EDITION NO. 02 — SEDUCTION V1 (COMING SOON) -->
+          <!-- EDITION NO. 02 — SEDUCTION V1 (COMING SOON -> seduction.html) -->
           <article class="creation-column reveal-up">
-            <div class="product-card product-card-upcoming" aria-label="Seduction V1 — Coming Soon">
+            <a
+              href="./seduction.html"
+              class="product-card product-card-upcoming product-trigger"
+              data-cursor-label="Preview Seduction V1"
+              aria-label="Seduction V1 — Coming Soon. Click to learn more."
+            >
               <div class="product-card-halo upcoming-halo" aria-hidden="true"></div>
               <div class="product-card-badge upcoming-badge">
                 <span>Coming Soon</span>
@@ -233,9 +272,9 @@
                   <span class="card-edition">Edition No. 02</span>
                   <h3 class="card-name">Seduction V1</h3>
                 </div>
-                <span class="card-action upcoming-action">Coming Soon</span>
+                <span class="card-action upcoming-action">Preview →</span>
               </div>
-            </div>
+            </a>
 
             <div class="product-dossier creation-dossier">
               <span class="dossier-label">Fresco Fragrances · Edition No. 02</span>
@@ -268,9 +307,9 @@
               </div>
 
               <div class="dossier-cta-slot">
-                <div class="btn-upcoming btn-wide" aria-disabled="true">
-                  <span>Coming Soon — Edition No. 02</span>
-                </div>
+                <a href="./seduction.html" class="btn-ghost btn-wide product-trigger" data-cursor-label="Preview Seduction V1">
+                  <span>View Seduction V1 — Coming Soon →</span>
+                </a>
               </div>
             </div>
           </article>
@@ -391,7 +430,7 @@
         </div>
         <div class="atelier-cta-wrap">
           <a href="./about.html" class="btn-ghost">Our Story</a>
-          <a href="https://frescofragrance.netlify.app/" class="btn-primary product-trigger">
+          <a href="https://frescofragrance.netlify.app/" class="btn-primary product-trigger" data-cursor-label="Open Sensation V1">
             <span>Visit Fresco Boutique</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
               <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round"/>
